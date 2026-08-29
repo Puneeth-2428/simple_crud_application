@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>User Management</h1>
+
+<!-- Form for Create / Update -->
+<div class="form-box">
+    <h2 id="form-title">Add New User</h2>
+    <input type="hidden" id="userId">
+
+    <label>Name:</label>
+    <input type="text" id="name" placeholder="Enter name">
+    <span class="error-text" id="nameError"></span>
+
+    <label>Email:</label>
+    <input type="email" id="email" placeholder="Enter email">
+    <span class="error-text" id="emailError"></span>
+
+    <button onclick="saveUser()" id="saveBtn">Add User</button>
+    <button onclick="resetForm()" id="cancelBtn" style="display:none;">Cancel</button>
+</div>
+
+<!-- Table of users -->
+<h2>All Users</h2>
+<table id="userTable">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody id="userTableBody">
+    <!-- rows inserted by JS -->
+    </tbody>
+</table>
+
+<p id="statusMsg"></p>
+
+<script src="script.js"></script>
+</body>
+</html>

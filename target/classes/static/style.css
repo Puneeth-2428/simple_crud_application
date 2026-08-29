@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form-box {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+.form-box button {
+    margin-top: 15px;
+    padding: 8px 14px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+td button {
+    margin-right: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+#statusMsg {
+    margin-top: 15px;
+    color: green;
+}
+
+.error-text {
+    display: block;
+    color: red;
+    font-size: 0.85em;
+    margin-top: 3px;
+    min-height: 16px;
+}
+
+input.invalid {
+    border: 1px solid red;
+}
